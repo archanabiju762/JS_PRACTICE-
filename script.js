@@ -69,6 +69,7 @@ console.log(student);
 delete student.course;                //delete
 console.log(student);
 
+console.log(student["date of birth"]);
 
 console.log("-----------------------------ARRAYS-----------------------------");
 let arr=[1,2,3];
